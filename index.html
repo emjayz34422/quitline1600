@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ศูนย์บริการเลิกบุหรี่ทางโทรศัพท์แห่งชาติ Quitline 1600 - มาร่วมเริ่มต้นเลิกบุหรี่เพื่อคนที่คุณรักและสุขภาพที่ดีขึ้น โทรฟรี ปรึกษาผู้เชี่ยวชาญและวางแผนเฉพาะบุคคล">
+    <title>Quitline 1600 — ศูนย์บริการเลิกบุหรี่ทางโทรศัพท์แห่งชาติ</title>
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+       1. Header Section
+       ========================================================================== -->
+    <header class="site-header" id="site-header">
+        <div class="container">
+            <a href="#" class="logo-link" aria-label="ลิงก์ไปหน้าแรก Quitline 1600">
+                <div class="logo-icon" aria-hidden="true">1600</div>
+                <div class="logo-text">Quitline<span>1600</span></div>
+            </a>
+            
+            <nav class="main-nav" aria-label="เมนูหลัก">
+                <ul class="nav-list">
+                    <li><a href="#benefits" class="nav-link">ประโยชน์</a></li>
+                    <li><a href="#why-us" class="nav-link">ทำไมต้องเป็นเรา</a></li>
+                    <li><a href="#how-it-works" class="nav-link">ขั้นตอนการทำงาน</a></li>
+                    <li><a href="#stories" class="nav-link">เรื่องราวความสำเร็จ</a></li>
+                    <li><a href="#faq" class="nav-link">คำถามที่พบบ่อย</a></li>
+                </ul>
+                <div class="header-cta">
+                    <a href="tel:1600" class="btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>โทร 1600</span>
+                    </a>
+                </div>
+            </nav>
+
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="เปิดเมนูมือถือ" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="mobile-nav-list">
+            <li><a href="#benefits" class="mobile-nav-link">ประโยชน์</a></li>
+            <li><a href="#why-us" class="mobile-nav-link">ทำไมต้องเป็นเรา</a></li>
+            <li><a href="#how-it-works" class="mobile-nav-link">ขั้นตอนการทำงาน</a></li>
+            <li><a href="#stories" class="mobile-nav-link">เรื่องราวความสำเร็จ</a></li>
+            <li><a href="#faq" class="mobile-nav-link">คำถามที่พบบ่อย</a></li>
+        </ul>
+        <div class="mobile-menu-cta">
+            <a href="tel:1600" class="btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>โทร 1600</span>
+            </a>
+            <button class="btn-secondary start-quiz-btn">
+                <span>ประเมินความพร้อม</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       2. Hero Section
+       ========================================================================== -->
+    <section class="hero-section">
+        <!-- Hero Background Image with Overlay -->
+        <div class="hero-bg-container">
+            <img src="./element/hero2.png" alt="ครอบครัวมีความสุข ปลอดควันบุหรี่ เพื่อลูกน้อยและคนที่รัก" class="hero-bg-img" width="1920" height="1080">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge-free">ปรึกษาฟรีและเป็นความลับสูงสุด</span>
+                <h1 class="hero-title">เพราะลูกของคุณ<br><span>อยากอยู่กับคุณไปนานๆ</span></h1>
+                <p class="hero-desc">เริ่มต้นวันนี้ เพื่อสุขภาพที่ดีของคุณและรอยยิ้มของคนที่คุณรัก พร้อมรับคำปรึกษาจากผู้เชี่ยวชาญของ Quitline 1600 ที่พร้อมรับฟังและอยู่เคียงข้างคุณ</p>
+                
+                <div class="hero-actions">
+                    <a href="tel:1600" class="btn-primary" id="main-hero-cta">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>โทร 1600 ฟรี ปรึกษาผู้เชี่ยวชาญ</span>
+                    </a>
+                    <button class="btn-secondary start-quiz-btn" aria-label="ประเมินความพร้อมในการเลิกบุหรี่">
+                        <span>ประเมินความพร้อม</span>
+                    </button>
+                </div>
+
+                <div class="trust-signals-inline">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>ให้บริการฟรีทั่วประเทศ</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>ข้อมูลส่วนบุคคลเป็นความลับสูงสุด</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. Benefits Section
+       ========================================================================== -->
+    <section class="benefits-section" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>ผลลัพธ์ที่ดีที่สุด... เพื่อชีวิตใหม่ของคุณและครอบครัว</h2>
+                <p>การตัดสินใจเลิกบุหรี่ในวันนี้ คือของขวัญที่ดีที่สุดที่คุณจะมอบให้ตัวเองและคนรอบข้าง</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <!-- Card 1 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </div>
+                    <h3>เพื่อสุขภาพที่ดีขึ้น</h3>
+                    <p>หายใจได้เต็มปอด ลดความดันโลหิต ลดความเสี่ยงโรคทางเดินหายใจ และคืนความแข็งแรงให้ร่างกายในระยะยาว</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3>เพื่อคนที่คุณรัก</h3>
+                    <p>มอบอากาศบริสุทธิ์ เสียงหัวเราะ และอ้อมกอดที่ปลอดภัยไร้กลิ่นสารเคมีตกค้างให้กับลูกและครอบครัว</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    </div>
+                    <h3>บ้านปลอดควันบุหรี่</h3>
+                    <p>สร้างสภาพแวดล้อมที่สะอาด ปลอดภัยสำหรับเด็กๆ ปราศจากควันบุหรี่มือสองและมือสามที่แฝงตัวอยู่ตามเครื่องเรือน</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>ประหยัดค่าใช้จ่าย</h3>
+                    <p>เปลี่ยนเงินค่าบุหรี่สะสมในแต่ละเดือนให้กลายเป็นเงินออมเพื่อการศึกษา ความสุข และอนาคตที่ดีกว่าของลูกน้อย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. Why Quitline 1600 Section
+       ========================================================================== -->
+    <section class="why-section" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>ทำไมต้องเลือก Quitline 1600?</h2>
+                <p>เราพร้อมเดินทางร่วมไปกับคุณในทุกความท้าทาย เพื่อผลลัพธ์การเลิกบุหรี่ที่มีประสิทธิภาพและยั่งยืน</p>
+            </div>
+            
+            <div class="why-grid">
+                <!-- Card 1 -->
+                <div class="why-card">
+                    <div class="why-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </div>
+                    <div class="why-content">
+                        <h3>ผู้เชี่ยวชาญให้คำปรึกษา</h3>
+                        <p>ให้บริการโดยผู้เชี่ยวชาญวิชาชีพที่พร้อมรับฟัง ให้คำแนะนำ ตลอดจนช่วยเหลือในการแก้ไขปัญหาอย่างเข้าใจและอบอุ่น ไร้การตัดสินใดๆ</p>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="why-card">
+                    <div class="why-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="12" y1="18" x2="12" y2="18.01"></line><path d="M12 6a3 3 0 1 1-3 3"></path></svg>
+                    </div>
+                    <div class="why-content">
+                        <h3>บริการฟรีและเป็นความลับ</h3>
+                        <p>โทรฟรีจากโทรศัพท์ทุกระบบทั่วประเทศไทย ไม่มีค่าใช้จ่ายแอบแฝงใดๆ ทั้งสิ้น และรับรองความปลอดภัยของข้อมูลส่วนตัวทั้งหมดในฐานข้อมูลลับสูงสุด</p>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="why-card">
+                    <div class="why-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <div class="why-content">
+                        <h3>วางแผนเฉพาะบุคคล</h3>
+                        <p>เพราะแต่ละคนมีเงื่อนไขชีวิตต่างกัน เราช่วยคุณวิเคราะห์พฤติกรรมการสูบ ค้นหารูปแบบความเครียด และออกแบบแนวทางเลิกบุหรี่ที่สอดรับกับวิถีชีวิตจริง</p>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="why-card">
+                    <div class="why-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <div class="why-content">
+                        <h3>ติดตามและให้กำลังใจต่อเนื่อง</h3>
+                        <p>เราไม่ปล่อยให้คุณสู้อย่างโดดเดี่ยว ทีมงานจะคอยโทรประสานงานติดตามผล ให้การสนับสนุน และเติมกำลังใจให้อย่างสม่ำเสมอในทุกช่วงระยะเปลี่ยนผ่าน</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. How It Works Section
+       ========================================================================== -->
+    <section class="how-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>เริ่มต้นง่ายๆ ใน 4 ขั้นตอน</h2>
+                <p>เพียงแค่กดโทรหาเรา เราจะคอยดูแลและนำทางคุณไปสู่เป้าหมายชีวิตใหม่ทีละก้าว</p>
+            </div>
+            
+            <div class="timeline">
+                <!-- Step 1 -->
+                <div class="timeline-step">
+                    <div class="step-num-container">1</div>
+                    <h3>โทร 1600</h3>
+                    <p>โทรติดต่อเลขหมาย 1600 ฟรี เพื่อแจ้งความจำนงในการรับบริการปรึกษาเพื่อเลิกบุหรี่</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="timeline-step">
+                    <div class="step-num-container">2</div>
+                    <h3>คุยผู้เชี่ยวชาญ</h3>
+                    <p>พูดคุยวิเคราะห์ประวัติ พฤติกรรม และเหตุผลในการสูบบุหรี่อย่างเป็นกันเองและสบายใจ</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="timeline-step">
+                    <div class="step-num-container">3</div>
+                    <h3>ร่วมวางแผน</h3>
+                    <p>ออกแบบแนวทางการเลิก วางกำหนดการวันเลิก และศึกษาเทคนิคการจัดการอุปสรรคความเครียด</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="timeline-step">
+                    <div class="step-num-container">4</div>
+                    <h3>ติดตามผลสำเร็จ</h3>
+                    <p>ทีมงานจะโทรสอบถามความเป็นไป ให้คำปรึกษาประคับประคอง และร่วมฉลองความสำเร็จไปกับคุณ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. Success Stories Section
+       ========================================================================== -->
+    <section class="stories-section" id="stories">
+        <div class="container">
+            <div class="section-header">
+                <h2>เรื่องราวความสำเร็จและแรงบันดาลใจ</h2>
+                <p>สัมผัสเรื่องราวและประสบการณ์จริงของผู้ที่ตัดสินใจเลิกบุหรี่สำเร็จ เพื่อชีวิตที่ดีขึ้นและลูกน้อย</p>
+            </div>
+            
+            <div class="stories-container">
+                <!-- Testimonial Card -->
+                <div class="story-card">
+                    <div class="story-content">
+                        <p class="story-quote">"ผมเคยพยายามเลิกบุหรี่หลายครั้ง แต่สุดท้ายก็กลับไปสูบเหมือนเดิม จนวันที่รู้ว่ากำลังจะมีลูก ผมอยากเป็นพ่อที่แข็งแรงและไม่อยากให้ลูกต้องได้รับควันบุหรี่มือสอง เลยตัดสินใจโทรหา Quitline 1600 ผู้เชี่ยวชาญช่วยวางแผนที่เหมาะกับชีวิตประจำวัน คอยติดตามและให้กำลังใจ จนวันนี้ผมเลิกบุหรี่ได้สำเร็จ และมั่นใจว่าผมกำลังเริ่มต้นสิ่งที่ดีที่สุดให้ครอบครัวครับ"</p>
+                        <div class="story-author">
+                            <div class="author-avatar" aria-hidden="true">ก</div>
+                            <div class="author-info">
+                                <h4>คุณเก่ง (นามสมมติ)</h4>
+                                <p>เลิกบุหรี่สำเร็จเพื่อลูกคนแรก</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stats Panel -->
+                <div class="stats-panel">
+                    <div class="stat-box">
+                        <div class="stat-number">92%</div>
+                        <div class="stat-label">ผู้ใช้บริการรู้สึกผ่อนคลายและอุ่นใจขึ้นเมื่อมีโค้ชคู่คิด</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">3 เท่า</div>
+                        <div class="stat-label">เพิ่มโอกาสเลิกบุหรี่สำเร็จเมื่อได้รับการติดตามต่อเนื่อง</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. FAQ Section
+       ========================================================================== -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>คำถามที่พบบ่อยและข้อกังวล</h2>
+                <p>รวบรวมข้อสงสัยเบื้องต้น เพื่อช่วยให้คุณเข้าใจและเริ่มต้นเข้าสู่บริการได้อย่างไร้กังวล</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-accordion">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>บริการ Quitline 1600 มีค่าใช้จ่ายหรือไม่?</h3>
+                            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                ไม่มีค่าใช้จ่ายใดๆ ทั้งสิ้นค่ะ บริการ Quitline 1600 เป็นบริการที่สนับสนุนโดยงบประมาณภาครัฐเพื่อสร้างสังคมปลอดบุหรี่ การปรึกษาฟรี 100% รวมทั้งค่าโทรศัพท์โทรจากทุกเครือข่ายมือถือและโทรศัพท์บ้านทั่วประเทศไทยก็ฟรีเช่นกันค่ะ
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>เมื่อโทรไปแล้วต้องเลิกบุหรี่ในทันทีเลยหรือไม่?</h3>
+                            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                ไม่จำเป็นค่ะ โค้ชผู้เชี่ยวชาญจะช่วยประเมินความพร้อมและสุขภาพของคุณก่อน จากนั้นจะช่วยพูดคุยแนะนำขั้นตอนเตรียมตัวเบื้องต้น ค่อยเป็นค่อยไปตามที่คุณสะดวกและพร้อมที่สุด ไม่มีการดึงดันหรือกดดันให้หยุดทันทีหากคุณยังไม่พร้อมค่ะ
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>ข้อมูลการสนทนาและประวัติของฉันจะถูกเปิดเผยไหม?</h3>
+                            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                ข้อมูลทุกอย่างที่คุยกันจะถูกเก็บรักษาไว้เป็นความลับสูงสุดตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคลและจริยธรรมทางการแพทย์ค่ะ จะไม่มีการเปิดเผยต่อสาธารณะ บุคคลภายนอก หรือหน่วยงานอื่นอย่างแน่นอน คุณสามารถพูดคุยได้อย่างอุ่นใจและสบายใจที่สุดค่ะ
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>ถ้าฉันมีเวลาน้อยมากและเครียดบ่อย จะมีแนวทางที่ช่วยได้ไหม?</h3>
+                            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                ช่วยได้อย่างแน่นอนค่ะ โค้ชของ Quitline 1600 คุ้นเคยกับพฤติกรรมของผู้ใช้บริการที่มีเวลาน้อยหรือทำงานหนักเป็นอย่างดี เราจะชวนคุณวางแผนสั้นๆ ที่เหมาะสมกับวิถีชีวิต มีวิธีจัดการอารมณ์และความเครียดทางเลือกทดแทนการสูบบุหรี่ และนัดหมายเวลาคุยสั้นๆ ตามที่คุณสะดวกที่สุดค่ะ
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       8. Final CTA Section
+       ========================================================================== -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-container">
+                <h2>เริ่มต้นวันนี้... เพื่อชีวิตใหม่ของคนที่คุณรักที่สุด</h2>
+                <p>การปรึกษาฟรีและไม่มีข้อผูกมัดใดๆ มาร่วมสร้างครอบครัวและบ้านที่ปลอดควัน ปลอดภัย เพื่อสุขภาพและรอยยิ้มของลูกน้อยไปด้วยกันนะคะ</p>
+                <div class="final-cta-buttons">
+                    <a href="tel:1600" class="btn-primary">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>โทร 1600 ฟรี ปรึกษาผู้เชี่ยวชาญ</span>
+                    </a>
+                    <button class="btn-secondary start-quiz-btn" aria-label="ทำแบบประเมินความพร้อมด้วยตนเอง">
+                        <span>เริ่มประเมินความพร้อม</span>
+                    </button>
+                </div>
+                <div class="cta-trust-badge">
+                    <span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        รักษาความลับสูงสุด
+                    </span>
+                    <span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        ไม่มีค่าใช้จ่ายตลอดเส้นทาง
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       9. Footer Section
+       ========================================================================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Quitline<span>1600</span></h3>
+                    <p>ศูนย์บริการเลิกบุหรี่ทางโทรศัพท์แห่งชาติ (Quitline 1600) จัดตั้งขึ้นภายใต้การดูแลและสนับสนุนของกระทรวงสาธารณสุขและภาครัฐ เพื่อให้บริการช่วยเหลือการเลิกบุหรี่แก่คนไทยอย่างทั่วถึง</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="ช่องทาง Facebook ของ Quitline 1600">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="ช่องทาง LINE ของ Quitline 1600">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>เมนูสำคัญ</h4>
+                    <ul>
+                        <li><a href="#benefits">ประโยชน์ของการเลิกบุหรี่</a></li>
+                        <li><a href="#why-us">จุดเด่นบริการ Quitline 1600</a></li>
+                        <li><a href="#how-it-works">ขั้นตอนการรับคำปรึกษา</a></li>
+                        <li><a href="#stories">เรื่องราวจากประสบการณ์จริง</a></li>
+                        <li><a href="#faq">คำถามที่พบบ่อย (FAQ)</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-hours">
+                    <h4>เวลาทำการและติดต่อ</h4>
+                    <p><strong>ให้บริการทุกวันจันทร์ - ศุกร์</strong><br>เวลา 07:30 น. - 20:00 น.</p>
+                    <p><strong>ติดต่อสอบถามเพิ่มเติม</strong><br>อีเมล: info@quitline1600.or.th<br>โทรสาร: 02-xxx-xxxx</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ศูนย์บริการเลิกบุหรี่ทางโทรศัพท์แห่งชาติ Quitline 1600. สงวนลิขสิทธิ์ทั้งหมด</p>
+                <div class="footer-legal-links">
+                    <a href="#">นโยบายความเป็นส่วนตัว (Privacy Policy)</a>
+                    <a href="#">เงื่อนไขการใช้งาน</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       10. Self-Assessment Modal (Assessment System)
+       ========================================================================== -->
+    <div class="modal-overlay" id="assessment-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-window">
+            <button class="modal-close-btn" id="close-quiz-btn" aria-label="ปิดกล่องแบบประเมินตนเอง">&times;</button>
+            
+            <div class="modal-header">
+                <h3 id="modal-title">ประเมินความพร้อมในการเลิกบุหรี่</h3>
+                <p>ใช้เวลาตอบเพียง 1 นาทีเพื่อรับแนวทางที่เหมาะกับคุณโดยเฉพาะ</p>
+            </div>
+            
+            <div class="modal-progress" aria-label="ความคืบหน้าแบบสอบถาม">
+                <span class="progress-dot active" aria-hidden="true"></span>
+                <span class="progress-dot" aria-hidden="true"></span>
+                <span class="progress-dot" aria-hidden="true"></span>
+            </div>
+
+            <!-- Question Step 1 -->
+            <div class="modal-step active" data-step-key="frequency">
+                <p class="question-text">1. ปัจจุบันคุณสูบบุหรี่เฉลี่ยวันละประมาณเท่าไหร่?</p>
+                <div class="options-list">
+                    <button class="option-btn" data-value="low">น้อยกว่า 5 มวนต่อวัน</button>
+                    <button class="option-btn" data-value="medium">5 ถึง 15 มวนต่อวัน</button>
+                    <button class="option-btn" data-value="high">มากกว่า 15 มวนต่อวัน</button>
+                </div>
+            </div>
+
+            <!-- Question Step 2 -->
+            <div class="modal-step" data-step-key="motivation">
+                <p class="question-text">2. อะไรคือแรงผลักดันหลักที่คุณอยากเลิกบุหรี่ในตอนนี้?</p>
+                <div class="options-list">
+                    <button class="option-btn" data-value="family">เพื่อลูก ครอบครัว และคนที่ฉันรัก</button>
+                    <button class="option-btn" data-value="health">เพื่อสุขภาพ ร่างกาย และความปลอดภัยของตัวเอง</button>
+                    <button class="option-btn" data-value="saving">เพื่อประหยัดเงินทองและค่าใช้จ่ายของที่บ้าน</button>
+                </div>
+            </div>
+
+            <!-- Question Step 3 -->
+            <div class="modal-step" data-step-key="history">
+                <p class="question-text">3. คุณเคยพยายามเลิกสูบบุหรี่ด้วยตนเองมาก่อนไหม?</p>
+                <div class="options-list">
+                    <button class="option-btn" data-value="none">ไม่เคยเลย นี่จะเป็นครั้งแรกของฉัน</button>
+                    <button class="option-btn" data-value="once">เคยลองมาบ้างแล้ว แต่ยังไม่ค่อยได้ผล</button>
+                    <button class="option-btn" data-value="often">เคยเลิกได้ระยะสั้น แต่กลับมาสูบเพราะความเครียด</button>
+                </div>
+            </div>
+
+            <!-- Result Step -->
+            <div class="modal-step" id="step-result">
+                <div class="assessment-result">
+                    <div class="result-icon" aria-hidden="true">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </div>
+                    <h4 class="result-title">คุณพร้อมทำเพื่อคนที่คุณรักที่สุดแล้ว!</h4>
+                    <p class="result-desc">แรงบันดาลใจจากครอบครัวคือพลังที่ยิ่งใหญ่ที่สุดในการเลิกบุหรี่ การมีผู้เชี่ยวชาญจาก Quitline 1600 คอยช่วยเหลือจะช่วยเพิ่มโอกาสเลิกบุหรี่สำเร็จถึง 3 เท่า เรามีแผนที่ปรับให้เข้ากับเวลาและความเครียดของคุณโดยเฉพาะ โทรหาเราวันนี้แบบฟรีๆ ได้เลยค่ะ</p>
+                    
+                    <a href="tel:1600" class="btn-primary" style="width:100%; margin-bottom:12px;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>โทร 1600 ฟรี ปรึกษาผู้เชี่ยวชาญ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link JS -->
+    <script src="./main.js"></script>
+</body>
+</html>
